@@ -28,7 +28,7 @@ module Legitbot # :nodoc:
   end
 
   # https://platform.openai.com/docs/bots
-  # rubocop:disable-next Metrics/ClassLength
+  # rubocop:disable-next Metrics/ClassLength, Metrics/CollectionLiteralLength
   class OpenAIChat < BotMatch
     # @fetch:url https://openai.com/chatgpt-user.json
     # @fetch:jsonpath $.prefixes[*].ipv4Prefix
