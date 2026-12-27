@@ -12,6 +12,7 @@ module Legitbot # :nodoc:
   end
 
   # https://developer.amazon.com/docs/amazonbot/amazonbot
+  # rubocop:disable-next Metrics/ClassLength, Metrics/CollectionLiteralLength
   class AmazonSearchBot < BotMatch
     # @fetch:url https://amzndevresources.com/amazonbot/searchbot-ip-addresses.json
     # @fetch:jsonpath $.prefixes[*].ipv4Prefix
@@ -532,6 +533,7 @@ module Legitbot # :nodoc:
   end
 
   # https://developer.amazon.com/docs/amazonbot/amazonbot
+  # rubocop:disable-next Metrics/ClassLength, Metrics/CollectionLiteralLength
   class AmazonUserBot < BotMatch
     # @fetch:url https://amzndevresources.com/amazonbot/amznuser-ip-addresses.json
     # @fetch:jsonpath $.prefixes[*].ipv4Prefix
