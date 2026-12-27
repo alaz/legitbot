@@ -17,7 +17,7 @@ module RuboCop
         REGEXP = /^\s*#\s*@fetch:(?<param>[a-z0-9_]+)\s+(?<arg>.*)?/
 
         def_node_matcher :on_ip_ranges, <<~PATTERN
-          (send nil? :ip_ranges $(array str+))
+          (send nil? :ip_ranges $(array str*))
         PATTERN
 
         def on_send(node)
