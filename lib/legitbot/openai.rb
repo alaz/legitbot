@@ -447,7 +447,18 @@ module Legitbot # :nodoc:
     ]
   end
 
+  # https://platform.openai.com/docs/bots
+  class OpenAIAds < BotMatch
+    # @fetch:url https://openai.com/adsbot.json
+    # @fetch:jsonpath $.prefixes[*].ipv4Prefix
+    ip_ranges %w[
+      20.168.90.128/25
+      130.131.229.128/25
+    ]
+  end
+
   rule Legitbot::GPTBot, %w[GPTBot]
   rule Legitbot::OpenAIChat, %w[ChatGPT-User]
   rule Legitbot::OpenAISearch, %w[OAI-SearchBot]
+  rule Legitbot::OpenAIAds, %w[OAI-AdsBot]
 end
